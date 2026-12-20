@@ -9,7 +9,7 @@
 <img src="https://img.shields.io/badge/Database-SQLite-003B57?logo=sqlite&logoColor=white" alt="SQLite" />
 <img src="https://img.shields.io/badge/Arabic%20%2F%20English-Supported-8b5cc8" alt="Arabic and English" />
 
-[استعراض المشروع](https://github.com/7amo-brazil/TC-Avatar-Bot) · [الإبلاغ عن مشكلة](https://github.com/7amo-brazil/TC-Avatar-Bot/issues)
+[استعراض المشروع](https://github.com/7amo-brazil/TC-Avatar-Bot) · [الإبلاغ عن مشكلة](https://discord.com/channels/@me/1336523833091297290)
 
 </div>
 
@@ -33,7 +33,7 @@ TC Avatar Bot بيحوّل سيرفرك لمكتبة منظمة للبروفاي
 
 <div align="center">
 
-[▶ شوف المعاينة المتحركة للبوت](https://ibb.co/53BcPDn)
+[▶ شوف معاينة ال gif البروفايل للبوت](https://ibb.co/53BcPDn)
 
 </div>
 
