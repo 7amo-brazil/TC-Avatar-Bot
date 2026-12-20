@@ -1,0 +1,29 @@
+{
+  "name": "tc-avatar-bot",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Premium avatars / profiles / wallpapers Discord bot (discord.js v14, Components V2) — smart compression + public image-host links",
+  "main": "src/index.js",
+  "scripts": {
+    "postinstall": "node scripts/setup-env.js",
+    "start": "node --max-old-space-size=320 src/index.js",
+    "test": "node scripts/selftest.js && node scripts/hosttest.js",
+    "emojis:build": "node scripts/build-emojis.js",
+    "covers:build": "node scripts/build-covers.js",
+    "logo:build": "node scripts/build-logo.js",
+    "selftest": "node scripts/selftest.js",
+    "preview": "node scripts/preview.js",
+    "hosttest": "node scripts/hosttest.js"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "^1.2.1",
+    "better-sqlite3": "^13.2.0",
+    "discord.js": "^14.28.1",
+    "dotenv": "^18.0.10",
+    "fontkit": "^3.0.0",
+    "sharp": "^0.35.6"
+  }
+}
